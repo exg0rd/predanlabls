@@ -1,0 +1,80 @@
+{
+  "normal": {
+    "source": "anomaly-free/anomaly-free.csv",
+    "total_rows": 9405,
+    "train_normal": {
+      "rows": 6583,
+      "start": "2020-02-08 13:30:47",
+      "end": "2020-02-08 15:27:32"
+    },
+    "val_normal": {
+      "rows": 2822,
+      "start": "2020-02-08 15:27:33",
+      "end": "2020-02-08 16:16:47"
+    }
+  },
+  "labeled": {
+    "val_anom": [
+      "valve1/0.csv",
+      "valve1/2.csv",
+      "valve1/4.csv",
+      "valve1/6.csv",
+      "valve1/8.csv",
+      "valve1/10.csv",
+      "valve1/12.csv",
+      "valve1/14.csv",
+      "valve2/0.csv",
+      "valve2/2.csv",
+      "other/1.csv",
+      "other/3.csv",
+      "other/5.csv",
+      "other/7.csv",
+      "other/9.csv",
+      "other/11.csv",
+      "other/13.csv"
+    ],
+    "test_anom": [
+      "valve1/1.csv",
+      "valve1/3.csv",
+      "valve1/5.csv",
+      "valve1/7.csv",
+      "valve1/9.csv",
+      "valve1/11.csv",
+      "valve1/13.csv",
+      "valve1/15.csv",
+      "valve2/1.csv",
+      "valve2/3.csv",
+      "other/2.csv",
+      "other/4.csv",
+      "other/6.csv",
+      "other/8.csv",
+      "other/10.csv",
+      "other/12.csv",
+      "other/14.csv"
+    ]
+  },
+  "scaling": {
+    "method": "StandardScaler",
+    "fit_on": "train_normal",
+    "mean": {
+      "Accelerometer1RMS": 0.21145813489290596,
+      "Accelerometer2RMS": 0.26936137612030986,
+      "Current": 2.406044662008203,
+      "Pressure": 0.10960626811484125,
+      "Temperature": 89.70283581953517,
+      "Thermocouple": 28.14597520887133,
+      "Voltage": 228.51450493695884,
+      "Volume Flow RateRMS": 124.78620370651679
+    },
+    "scale": {
+      "Accelerometer1RMS": 0.004481562963770584,
+      "Accelerometer2RMS": 0.003877001494374298,
+      "Current": 0.48655001279121446,
+      "Pressure": 0.254066596557629,
+      "Temperature": 0.6442016028104954,
+      "Thermocouple": 0.6306276691525098,
+      "Voltage": 10.98320997484802,
+      "Volume Flow RateRMS": 1.6713757637398075
+    }
+  }
+}

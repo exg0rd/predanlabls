@@ -1,0 +1,412 @@
+{
+  "ensemble": "weighted_z_if_ae",
+  "weights": {
+    "z_baseline": 0.3,
+    "mad_l2": 0.0,
+    "iforest": 0.4,
+    "autoencoder": 0.3
+  },
+  "mode": "weighted",
+  "median_window": 5,
+  "causal_median": true,
+  "normalizer_fit_on": "val_anom normal segments (target regime)",
+  "ae_error": "huber",
+  "target_fa_per_hour_val_anom_normal": 10.0,
+  "threshold": 0.45987425638022283,
+  "val_normal_hours": 3.622172703716365,
+  "test_normal_hours": 3.5189589430246,
+  "val_anom_metrics": {
+    "tp": 67.0,
+    "fp": 36.0,
+    "fn": 6273.0,
+    "precision": 0.6504854368932039,
+    "recall": 0.01056782334384858,
+    "f1": 0.020797765016296755,
+    "pr_auc": 0.38894979419856957,
+    "threshold": 0.45987425638022283,
+    "event_recall": 0.29411764705882354,
+    "detected_events": 5.0,
+    "total_events": 17.0,
+    "mean_detection_delay_s": 65.0,
+    "median_detection_delay_s": 73.0,
+    "false_alarms": 36.0,
+    "normal_rows": 12338.0,
+    "false_alarms_per_hour": 9.938786177440916,
+    "fpr_normal": 0.0029178148808558925
+  },
+  "test_anom_metrics": {
+    "tp": 133.0,
+    "fp": 42.0,
+    "fn": 6594.0,
+    "precision": 0.76,
+    "recall": 0.019771071800208116,
+    "f1": 0.038539553752535496,
+    "pr_auc": 0.438613042783142,
+    "threshold": 0.45987425638022283,
+    "event_recall": 0.4117647058823529,
+    "detected_events": 7.0,
+    "total_events": 17.0,
+    "mean_detection_delay_s": 102.14285714285714,
+    "median_detection_delay_s": 68.0,
+    "false_alarms": 42.0,
+    "normal_rows": 11996.0,
+    "false_alarms_per_hour": 11.935348118583146,
+    "fpr_normal": 0.0035011670556852285
+  },
+  "val_normal_threshold": -0.3209815409375778,
+  "val_normal_test_metrics": {
+    "tp": 5275.0,
+    "fp": 8535.0,
+    "fn": 1452.0,
+    "precision": 0.38196958725561186,
+    "recall": 0.7841534116247956,
+    "f1": 0.5137069679115742,
+    "pr_auc": 0.438613042783142,
+    "threshold": -0.3209815409375778,
+    "event_recall": 0.9411764705882353,
+    "detected_events": 16.0,
+    "total_events": 17.0,
+    "mean_detection_delay_s": 13.0,
+    "median_detection_delay_s": 0.0,
+    "false_alarms": 8535.0,
+    "normal_rows": 11996.0,
+    "false_alarms_per_hour": 2425.433242669218,
+    "fpr_normal": 0.7114871623874625
+  },
+  "all_ones_test": {
+    "pr_auc": 0.35929071195855367,
+    "f1": 0.5286444007858546,
+    "precision": 0.35929071195855367,
+    "recall": 1.0,
+    "event_recall": 1.0,
+    "mean_detection_delay_s": 0.0,
+    "false_alarms_per_hour": 3408.96276263151,
+    "fpr_normal": 1.0,
+    "prevalence": 0.35929071195855367
+  },
+  "bounded_recall": [
+    {
+      "split": "val_anom",
+      "window_s": 15,
+      "actual_bounded_recall": 0.11764705882352941,
+      "detected": 2,
+      "total": 17,
+      "mean_delay_within_window_s": 3.5,
+      "expected_random_recall": 0.04056586313335642,
+      "fa_per_hour": 9.938786177440916
+    },
+    {
+      "split": "val_anom",
+      "window_s": 30,
+      "actual_bounded_recall": 0.11764705882352941,
+      "detected": 2,
+      "total": 17,
+      "mean_delay_within_window_s": 3.5,
+      "expected_random_recall": 0.07948613701495855,
+      "fa_per_hour": 9.938786177440916
+    },
+    {
+      "split": "val_anom",
+      "window_s": 60,
+      "actual_bounded_recall": 0.11764705882352941,
+      "detected": 2,
+      "total": 17,
+      "mean_delay_within_window_s": 3.5,
+      "expected_random_recall": 0.1526542280523564,
+      "fa_per_hour": 9.938786177440916
+    },
+    {
+      "split": "test_anom",
+      "window_s": 15,
+      "actual_bounded_recall": 0.0,
+      "detected": 0,
+      "total": 17,
+      "mean_delay_within_window_s": NaN,
+      "expected_random_recall": 0.04851429609906188,
+      "fa_per_hour": 11.935348118583146
+    },
+    {
+      "split": "test_anom",
+      "window_s": 30,
+      "actual_bounded_recall": 0.0,
+      "detected": 0,
+      "total": 17,
+      "mean_delay_within_window_s": NaN,
+      "expected_random_recall": 0.09467495527213632,
+      "fa_per_hour": 11.935348118583146
+    },
+    {
+      "split": "test_anom",
+      "window_s": 60,
+      "actual_bounded_recall": 0.11764705882352941,
+      "detected": 2,
+      "total": 17,
+      "mean_delay_within_window_s": 41.0,
+      "expected_random_recall": 0.18038656338849157,
+      "fa_per_hour": 11.935348118583146
+    }
+  ],
+  "bootstrap_ci": [
+    {
+      "metric": "macro_pr_auc",
+      "point": 0.5255159487310885,
+      "ci_low": 0.4427594549802593,
+      "ci_high": 0.6197631298755713
+    },
+    {
+      "metric": "macro_f1",
+      "point": 0.03648978964091317,
+      "ci_low": 0.012950422235276109,
+      "ci_high": 0.06156541825200346
+    },
+    {
+      "metric": "event_recall",
+      "point": 0.4117647058823529,
+      "ci_low": 0.17647058823529413,
+      "ci_high": 0.6470588235294118
+    },
+    {
+      "metric": "mean_delay_s",
+      "point": 102.14285714285714,
+      "ci_low": 49.996875,
+      "ci_high": 202.62604166666665
+    }
+  ],
+  "test_files": [
+    {
+      "file": "valve1/1.csv",
+      "group": "valve1",
+      "pr_auc": 0.5112602111942168,
+      "f1": 0.13303769401330376,
+      "precision": 0.6122448979591837,
+      "recall": 0.07462686567164178,
+      "events": 1,
+      "detected": 1,
+      "delays": [
+        345.0
+      ],
+      "fp_normal": 19,
+      "normal_rows": 743
+    },
+    {
+      "file": "valve1/3.csv",
+      "group": "valve1",
+      "pr_auc": 0.3135649159927507,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "events": 1,
+      "detected": 0,
+      "delays": [],
+      "fp_normal": 13,
+      "normal_rows": 744
+    },
+    {
+      "file": "valve1/5.csv",
+      "group": "valve1",
+      "pr_auc": 0.47791979155941416,
+      "f1": 0.09004739336492891,
+      "precision": 1.0,
+      "recall": 0.04714640198511166,
+      "events": 1,
+      "detected": 1,
+      "delays": [
+        61.0
+      ],
+      "fp_normal": 0,
+      "normal_rows": 751
+    },
+    {
+      "file": "valve1/7.csv",
+      "group": "valve1",
+      "pr_auc": 0.5750958387708107,
+      "f1": 0.03398058252427184,
+      "precision": 1.0,
+      "recall": 0.01728395061728395,
+      "events": 1,
+      "detected": 1,
+      "delays": [
+        77.0
+      ],
+      "fp_normal": 0,
+      "normal_rows": 689
+    },
+    {
+      "file": "valve1/9.csv",
+      "group": "valve1",
+      "pr_auc": 0.4148076042123858,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "events": 1,
+      "detected": 0,
+      "delays": [],
+      "fp_normal": 0,
+      "normal_rows": 746
+    },
+    {
+      "file": "valve1/11.csv",
+      "group": "valve1",
+      "pr_auc": 0.3919161813767094,
+      "f1": 0.05314009661835749,
+      "precision": 0.7333333333333333,
+      "recall": 0.02756892230576441,
+      "events": 1,
+      "detected": 1,
+      "delays": [
+        68.0
+      ],
+      "fp_normal": 4,
+      "normal_rows": 742
+    },
+    {
+      "file": "valve1/13.csv",
+      "group": "valve1",
+      "pr_auc": 0.5052923512753303,
+      "f1": 0.13986013986013987,
+      "precision": 1.0,
+      "recall": 0.07518796992481203,
+      "events": 1,
+      "detected": 1,
+      "delays": [
+        51.0
+      ],
+      "fp_normal": 0,
+      "normal_rows": 741
+    },
+    {
+      "file": "valve1/15.csv",
+      "group": "valve1",
+      "pr_auc": 0.7157100375291998,
+      "f1": 0.15102974828375287,
+      "precision": 1.0,
+      "recall": 0.08168316831683169,
+      "events": 1,
+      "detected": 1,
+      "delays": [
+        31.0
+      ],
+      "fp_normal": 0,
+      "normal_rows": 746
+    },
+    {
+      "file": "valve2/1.csv",
+      "group": "valve2",
+      "pr_auc": 0.3591246592560801,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "events": 1,
+      "detected": 0,
+      "delays": [],
+      "fp_normal": 5,
+      "normal_rows": 730
+    },
+    {
+      "file": "valve2/3.csv",
+      "group": "valve2",
+      "pr_auc": 0.3815709710086851,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "events": 1,
+      "detected": 0,
+      "delays": [],
+      "fp_normal": 0,
+      "normal_rows": 600
+    },
+    {
+      "file": "other/2.csv",
+      "group": "other",
+      "pr_auc": 0.6173687489929836,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "events": 1,
+      "detected": 0,
+      "delays": [],
+      "fp_normal": 0,
+      "normal_rows": 396
+    },
+    {
+      "file": "other/4.csv",
+      "group": "other",
+      "pr_auc": 0.36654044017809817,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "events": 1,
+      "detected": 0,
+      "delays": [],
+      "fp_normal": 0,
+      "normal_rows": 796
+    },
+    {
+      "file": "other/6.csv",
+      "group": "other",
+      "pr_auc": 0.982436428431017,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "events": 1,
+      "detected": 0,
+      "delays": [],
+      "fp_normal": 0,
+      "normal_rows": 745
+    },
+    {
+      "file": "other/8.csv",
+      "group": "other",
+      "pr_auc": 0.28698429231074474,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "events": 1,
+      "detected": 0,
+      "delays": [],
+      "fp_normal": 0,
+      "normal_rows": 744
+    },
+    {
+      "file": "other/10.csv",
+      "group": "other",
+      "pr_auc": 0.5522825098210473,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "events": 1,
+      "detected": 0,
+      "delays": [],
+      "fp_normal": 0,
+      "normal_rows": 741
+    },
+    {
+      "file": "other/12.csv",
+      "group": "other",
+      "pr_auc": 0.8724537950322055,
+      "f1": 0.019230769230769232,
+      "precision": 1.0,
+      "recall": 0.009708737864077669,
+      "events": 1,
+      "detected": 1,
+      "delays": [
+        82.0
+      ],
+      "fp_normal": 0,
+      "normal_rows": 739
+    },
+    {
+      "file": "other/14.csv",
+      "group": "other",
+      "pr_auc": 0.6094423514868251,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "events": 1,
+      "detected": 0,
+      "delays": [],
+      "fp_normal": 1,
+      "normal_rows": 603
+    }
+  ]
+}
